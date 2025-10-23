@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mativuna · Urgências</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" type="img/x-icon" href="img/icone.png">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-accent">DASH</span><span class="brand-normal">CITY</span>
+    </div>
+    <nav class="top-nav">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="index.html">Notícias</a></li>
+      <li><a href="index.html">Social</a></li>
+      <li><a class="active" href="index.html">Urgências</a></li>
+      <a>Configurações</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <aside class="leftbar">
+        <div class="leftbar-header">Canais</div>
+
+        <button class="channel active" data-target="avisos">
+          <div class="channel-icon">!</div>
+          <div class="channel-label">Avisos Urgentes</div>
+        </button>
+
+        <button class="channel" data-target="comunidade">
+          <div class="channel-icon">+</div>
+          <div class="channel-label">Com. da Cidade</div>
+        </button>
+
+        <div class="leftbar-footer">
+          <small>Mativuna • Área de Urgências</small>
+        </div>
+      </aside>
+
+      <section class="content">
+        <!-- Avisos Urgentes (canal 1) -->
+        <div id="avisos" class="channel-content active">
+          <div class="content-header">
+            <h1>Avisos Urgentes</h1>
+            <p class="muted">Últimos alertas e ocorrências na cidade</p>
+          </div>
+
+          <div class="cards-grid">
+            <!-- Card 1 -->
+            <article class="card">
+              <div class="card-badge urgent">Alerta</div>
+              <div class="card-media">
+                <!-- Simple SVG placeholder -->
+                <svg viewBox="0 0 400 200" class="card-img" preserveAspectRatio="xMidYMid slice">
+                  <rect width="100%" height="100%" fill="#dfeff4"></rect>
+                  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#546b77" font-size="20">Manutenção</text>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Interdição temporária na Rua BoaPera</h3>
+                <p>Rua BoaPera está em obra neste momento. A pedido dos moradores, a prefeitura começou a manutenção esta manhã, tampando os buracos e nivelando as calçadas.</p>
+                <div class="meta">Agora • Administração de Obras</div>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card">
+              <div class="card-badge info">Info</div>
+              <div class="card-media">
+                <svg viewBox="0 0 400 200" class="card-img" preserveAspectRatio="xMidYMid slice">
+                  <rect width="100%" height="100%" fill="#f7f3e8"></rect>
+                  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#8b6f2b" font-size="20">Energia</text>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Falta de energia no bairro Novo Horizonte</h3>
+                <p>Companhia elétrica informa previsão de retorno em até 2 horas. Equipe técnica já está trabalhando no conserto.</p>
+                <div class="meta">Há 12 min • Serviços Públicos</div>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card">
+              <div class="card-badge event">Evento</div>
+              <div class="card-media">
+                <svg viewBox="0 0 400 200" class="card-img" preserveAspectRatio="xMidYMid slice">
+                  <rect width="100%" height="100%" fill="#eaf1e9"></rect>
+                  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#2f6b3a" font-size="20">Feira</text>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Feira da Agricultura na Praça Central</h3>
+                <p>Evento adiado para o próximo sábado devido à chuva. Haverá stands de produtores locais e atividades para crianças.</p>
+                <div class="meta">Hoje • Secretaria de Cultura</div>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="card">
+              <div class="card-badge warning">Aviso</div>
+              <div class="card-media">
+                <svg viewBox="0 0 400 200" class="card-img" preserveAspectRatio="xMidYMid slice">
+                  <rect width="100%" height="100%" fill="#fff6f0"></rect>
+                  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#7a3a2a" font-size="20">Trânsito</text>
+                </svg>
+              </div>
+              <div class="card-body">
+                <h3>Trânsito intenso na Rodovia 7</h3>
+                <p>Acidente no km 13. Sinalize com antecedência e redobre atenção. Trânsito sendo desviado pelos acessos laterais.</p>
+                <div class="meta">Há 45 min • Trânsito Mativuna</div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Comunidade / Chat (canal 2) -->
+        <div id="comunidade" class="channel-content">
+          <div class="content-header">
+            <h1>Comunicados da Cidade</h1>
+            <p class="muted">Publicações oficiais — votações ativas e comunicados</p>
+          </div>
+
+          <div class="chat-wrapper">
+            <!-- Admin post with text -->
+            <div class="chat-post admin">
+              <div class="avatar">PS</div>
+              <div class="post-body">
+                <div class="post-head">
+                  <strong>Paulo Skytap - ADM</strong>
+                  <span class="post-time">• 09:15</span>
+                </div>
+                <div class="post-content">
+                  <p>Iniciaremos a revitalização da Praça das Orquídeas na próxima segunda-feira. As obras tem duração prevista de 4 semanas. Pedimos compreensão e rotas alternativas.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Admin post with image -->
+            <div class="chat-post admin">
+              <div class="avatar">GM</div>
+              <div class="post-body">
+                <div class="post-head">
+                  <strong>Gustavo Malone - ADM</strong>
+                  <span class="post-time">• Ontem</span>
+                </div>
+                <div class="post-content">
+                  <p>INCRÍVEL! Mesmo no Brasil, o pessoal leva o Halloween aqui a sério. Olha a casa do Juninho, morador da rua Pombina</p>
+                  <div class="post-image">
+                    <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet">
+                      <rect width="100%" height="100%" fill="#dbeef7"></rect>
+                      <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#1f4a5a" font-size="20">Ponto Acessível (prévia)</text>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Poll (voting) -->
+            <div class="chat-post admin poll" data-poll-id="poll-01">
+              <div class="avatar">LR</div>
+              <div class="post-body">
+                <div class="post-head">
+                  <strong>Luiz Royale - ADM</strong>
+                  <span class="post-time">• Há 2 dias</span>
+                </div>
+                <div class="post-content">
+                  <p class="message">Qual atividade você prefere para a reabertura da Praça Central?</p>
+
+                  <div class="poll" data-initial='{"options":[{"label":"Concerto ao ar livre","votes":8450},{"label":"Feira de artesanato","votes":10230},{"label":"Mostra gastronômica","votes":6780},{"label":"Exposição cultural","votes":4120}]}'>
+
+                    <div class="poll-options"></div>
+
+                    <div class="poll-footer">
+                      <button class="btn btn-vote">Votar</button>
+                      <div class="poll-stats muted">Votos simulados: <span class="total-votes">29680</span></div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Poll 2 -->
+            <div class="chat-post admin poll" data-poll-id="poll-02">
+              <div class="avatar">LC</div>
+              <div class="post-body">
+                <div class="post-head">
+                  <strong>Luiza Conceição - ADM</strong>
+                  <span class="post-time">• Há 5 dias</span>
+                </div>
+                <div class="post-content">
+                  <p>Deve-se manter bloqueio noturno na Rua das Palmeiras para obras de saneamento?</p>
+
+                  <div class="poll" data-initial='{"options":[{"label":"Sim, manter","votes":15890},{"label":"Não, abrir à noite","votes":6240},{"label":"Apenas finais de semana","votes":4020}]}'>
+
+                    <div class="poll-options"></div>
+
+                    <div class="poll-footer">
+                      <button class="btn btn-vote">Votar</button>
+                      <div class="poll-stats muted">Votos simulados: <span class="total-votes">26150</span></div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- final note -->
+            <div class="chat-end muted">Mensagens publicadas apenas por administradores. Você pode interagir apenas votando nas enquetes.</div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© Mativuna — Simulação · Área de Urgências</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
